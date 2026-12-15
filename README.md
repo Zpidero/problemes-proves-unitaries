@@ -1,6 +1,6 @@
 # Problemes de proves unitàries — Problemes 1 i 3
 
-Enginyeria del Software · Tema IV (2a part) — Proves unitàries · Curs 2026/2027
+Enginyeria del Software — Proves unitàries · Curs 2026/2027
 
 Java 17+ · JUnit 5 · Maven
 
